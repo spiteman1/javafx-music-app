@@ -1,14 +1,28 @@
-# javafx-music-app
-A music file management app made using javaFX
-<img width="1170" height="1027" alt="image" src="https://github.com/user-attachments/assets/254584c9-e884-466b-869b-15409cc6b3a2" />
+# 🎵 JavaFX Music App
 
+A lightweight music file management application built entirely with JavaFX. 
 
-To run the app you need to have javaFX installed as well as the Java Development Kit (JDK)
+<div align="center">
+  <img width="800" alt="JavaFX Music App Interface" src="https://github.com/user-attachments/assets/254584c9-e884-466b-869b-15409cc6b3a2" />
+</div>
 
-Instructions to run:
--clone the repository
--open the folder in your IDE of choice
--locate the "main" file which is inside src ( you will have to click through multiple files to get to "main" )
--run main 
+## 🛠️ Prerequisites
 
-The app gives you default music files however you can add your own and remove the default ones whenever you wish.
+To run this app without your IDE throwing more errors than a fresh genin failing the Bell Test, make sure you have the following installed on your machine:
+* **Java Development Kit (JDK)**
+* **JavaFX**
+
+## 🚀 How to Run
+
+1.  **Clone the repository** to your local machine:
+    ```bash
+    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    ```
+2.  **Open the project:** Open the cloned folder in your IDE of choice (IntelliJ, Eclipse, VS Code, etc.).
+3.  **Locate the Main file:** Navigate into the `src` directory. You will have to click through the package folders to find the `Main` file.
+4.  **Run the app:** Execute `Main` and let the app spin up!
+
+## 🎧 Features
+
+* **Out-of-the-box ready:** The app comes packed with default music files so you can test it immediately.
+* **Fully customizable:** Easily add your own tracks or banish the default ones to the void whenever you wish.
