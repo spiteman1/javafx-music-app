@@ -8,7 +8,7 @@ A lightweight music file management application built entirely with JavaFX.
 
 ## 🛠️ Prerequisites
 
-To run this app without your IDE throwing more errors than a fresh genin failing the Bell Test, make sure you have the following installed on your machine:
+To run this app without your IDE throwing errors , make sure you have the following installed on your machine:
 * **Java Development Kit (JDK)**
 * **JavaFX**
 
